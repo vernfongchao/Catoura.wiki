@@ -58,28 +58,28 @@ Replies
 | user_id | int | ref: > cats.id |
 | comment_id | int | ref: > comments.id |
 
-Questions_Upvote
+Question_Upvotes
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats_id not null |
 | question_id | int | ref: > questions.id |
 
-Questions_Downvote
+Question_Downvotes
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats.id not null |
 | question_id | int | ref: > questions.id |
 
-Answers_Upvote
+Answer_Upvotes
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats.id not null |
 | answer_id | int | ref: > answers.id |
 
-Answers_Downvote
+Answer_Downvotes
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
