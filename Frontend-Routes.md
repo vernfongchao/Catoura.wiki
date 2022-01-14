@@ -42,6 +42,7 @@ This is a question's detail page. In this page we will be able to see the questi
 * **_Get /questions/:id_**
 * **_Put /questions/:id_**
 * **_Delete /questions/:id_**
+
 * **_Post /answers_**
 * **_Put /answers/:id_**
 * **_Delete /answers/:id_**
@@ -57,8 +58,8 @@ This is a question's detail page. In this page we will be able to see the questi
 
 This page displays a list of questions
 
-* **_Get /questions_**
-* **_GET /questions/:id_**
+* **_Get /topics_**
+* **_GET /topics/:id_**
 * **_Delete /questions/:id_**
 
 
