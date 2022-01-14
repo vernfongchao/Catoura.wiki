@@ -32,7 +32,7 @@ topics
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
-| title | string | not null |
+| title | string | unique, not null |
 | user_id | int | ref: > cats_id |
 
 questiontopics
