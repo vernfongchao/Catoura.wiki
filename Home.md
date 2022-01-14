@@ -7,3 +7,5 @@ This project is based off of [Quora](https://www.quora.com/) but for cats!
 ## [User Stories](https://github.com/vernfongchao/Catoura/wiki/User-Stories)
 
 ## [API Documentation](https://github.com/vernfongchao/Catoura/wiki/API-Documentation)
+
+##[Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
