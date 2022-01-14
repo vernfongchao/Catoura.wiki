@@ -103,15 +103,15 @@ Delete Questions
 
 # Upvotes
 
+ - As a user I want to be able to upvote or downvote question and/or answers 
+   - Bonus: also to comments
+ - As a user I want to upvote or downvote based on the quality or the importance of the question. 
+ - If I upvote a question it is because I feel like that question is the same question I have or because I feel like this question is important and should be answered.
 
-As a user I want to be able to upvote or downvote question and/or answers 
-Bonus: also to comments
-	As a user I want to upvote or downvote based on the quality or the importance of the question. If I upvote a question it is because I feel like that question is the same question I have or because I feel like this question is important and should be answered.
+ - As a non user and I see a question or answer I want to vote, I will be prompted to signup/login
+ - This is a feature to users so if you want to vote you have to be a user
 
-As a non user and i see a question or answer i want to vote, i will be prompted to signup/login
-	This is a feature to users so if you want to vote you have to be a user
+ - As a user or non user I should be able to see upvotes and downvotes to a question or answer.
 
-As a user or non user I should be able to see upvotes and downvotes to a question or answer.
-
-As a user I want to be able to change or remove my vote
-	If I misclicked or want to change how I feel about this question or answer I should be able to change it.
+ - As a user I want to be able to change or remove my vote
+	 - If I misclicked or want to change how I feel about this question or answer I should be able to change it.
