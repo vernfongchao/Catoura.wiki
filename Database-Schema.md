@@ -1,5 +1,5 @@
 ### Data Model
-![Database Tables](https://i.ibb.co/fqxR0KF/Tables-V1-0.png)
+![Database Tables](https://i.ibb.co/WFBhZyD/Tables-V1-1.png)
 
 Cats
 | column name | data type | details |
