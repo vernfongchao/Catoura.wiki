@@ -34,14 +34,12 @@ Question Form Page
 Page to a specific question
 * **_Get /questions/:id_**
 * **_Delete /questions/:id_**
-* **_Post /questions/id/answers_**
+* **_Post /answers_**
+* **_Delete /answers_**
 * **_Post /questions/id/upvote_**
 * **_Delete /questions/id/upvote_**
 * **_Post /questions/id/downvote_**
 * **_Delete /questions/id/downvote_**
-* **_Post /answers_**
-* **_Delete /answers_**
 
-## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
 
 
