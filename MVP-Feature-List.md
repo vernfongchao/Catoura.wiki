@@ -34,7 +34,7 @@ Bonus Feature:
  - Logged in Users can edit/remove comments
 
 
-### 4. Topics/Tags
+### 4. Topics
  - Logged in users can add a predefined tag to their own questions
  - Logged in users can remove their own tags to their own questions
  - All users can click on a topic/tag to view a list of questions that has that topic/tag
