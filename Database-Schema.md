@@ -1,7 +1,7 @@
 ### Data Model
 ![Database Tables](https://i.ibb.co/WFBhZyD/Tables-V1-1.png)
 
-Cats## 
+## Cats 
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
@@ -13,7 +13,7 @@ Cats##
 | favFood | string | not null |
 | created_at | timestamp | not null |
 
-Questions## 
+## Questions
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
@@ -22,7 +22,7 @@ Questions##
 | user_id | int | ref: > cats.id |
 | created_at | timestamp | not null |
 
-Answers## 
+## Answers
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
@@ -30,28 +30,28 @@ Answers##
 | user_id | int | ref: > cats.id |
 | questions_id | int | ref: > questions.id not null |
 
-Topics## 
+## Topics
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | title | string | unique, not null |
 | user_id | int | ref: > cats.id |
 
-Question_Topics## 
+## Question_Topics
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | question_id | int | ref: > questions.id not null |
 | topic_id | int | ref: > topics.id |
 
-Comments## 
+## Comments 
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats.id not null |
 | answer_id | int | ref: > answers.id |
 
-Replies
+## Replies
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
@@ -59,28 +59,28 @@ Replies
 | user_id | int | ref: > cats.id |
 | comment_id | int | ref: > comments.id |
 
-Question_Upvotes## 
+## Question_Upvotes
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats_id not null |
 | question_id | int | ref: > questions.id |
 
-Question_Downvotes## 
+## Question_Downvotes 
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats.id not null |
 | question_id | int | ref: > questions.id |
 
-Answer_Upvotes## 
+## Answer_Upvotes
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats.id not null |
 | answer_id | int | ref: > answers.id |
 
-Answer_Downvotes## 
+## Answer_Downvotes 
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
