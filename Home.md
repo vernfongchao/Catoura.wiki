@@ -2,4 +2,4 @@ Welcome to the Catoura wiki!
 
 This project is based off of [Quora](https://www.quora.com/) but for cats!
 
-# 
+# [Feature List](https://github.com/vernfongchao/Catoura/wiki/MVP-Feature-List)
