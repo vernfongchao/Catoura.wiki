@@ -1,4 +1,4 @@
-Database Schema
+![Database Tables](https://ibb.co/bQKhdym)Database Schema
 
 Cats
 | column name | data type | details |
