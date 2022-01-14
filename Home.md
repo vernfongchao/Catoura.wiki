@@ -18,4 +18,7 @@ API routes that return JSON and that will be used by the frontend routes
 
 ## [Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
 
+Schema of the PostgresQL database
+
 ## [Frontend Routes](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes)
+
