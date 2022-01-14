@@ -114,7 +114,7 @@ So that I can, as a private minded cat, delete my search history
 
 
 
-User Story 6: Upvotes
+# User Story 6: Upvotes
 
 
 As a user I want to be able to upvote or downvote question and/or answers 
