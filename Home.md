@@ -16,9 +16,11 @@ List of user stories for each feature
 
 API routes that return JSON and that will be used by the frontend routes
 
+
 ## [Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
 ## [Frontend Routes](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes)
 
+Routes that return an HTML page that the user can interact with
