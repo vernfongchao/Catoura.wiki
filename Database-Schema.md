@@ -56,3 +56,17 @@ replies
 | content | string | not null |
 | user_id | int | ref: > cats.id |
 | comment_id | int | ref: > comments.id |
+
+catsupvotequestion
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| user_id | int | ref: > cats_id not null |
+| question_id | int | ref: > questions.id |
+
+catsdownvotequestion
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| user_id | int | ref: > cats_id not null |
+| question_id | int | ref: > questions.id |
