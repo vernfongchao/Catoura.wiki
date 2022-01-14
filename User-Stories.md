@@ -61,43 +61,40 @@ Delete Questions
 
  - As a logged in User, my homepage will display a list of Topics that were pre-selected on the left of the page. I will be able to add a topic to the pre-selected group of topics on the left.
 
-When viewing a question:
-A pre-selected group of topics (for the Logged-in or Logged-out User) will be listed on the left, and a list of Related Topics will be listed on the right.
+ - Viewing a question
+    - A pre-selected group of topics (for the Logged-in or Logged-out User) will be listed on the left, and a list of Related Topics will be listed on the right.
 
-When posting a question:
-	The website will prompt me to attach a Topic to the question. This way the topics will be assigned to the questions. 
+ - When posting a question:
+	- The website will prompt me to attach a Topic to the question. This way the topics will be assigned to the questions. 
 
-How are topics assigned to answers?
-Answers will have the same topic to the question in which they are pertaining to.
-
-When navigating to a page with a topic that does not exist, it will display a Page Not Found. 
+- When navigating to a page with a topic that does not exist, it will display a Page Not Found. 
 
 # Search Bar
 
-Create
-	As a logged in or out User I want to be able to be able use a search bar
-When I am on the questions and/or answers page. Search page?
-I can write and submit a new search query
-So that I can find questions I am interested in
-So I can see a history of my previous searches
+ - Create
+    - As a logged in or out User I want to be able to be able use a search bar on a search page
+    - When I am on the search page
+    - I can write and submit a new search query
+       - So that I can find questions I am interested in
+       - So I can see a history of my previous searches
 
-Read
-	As a logged in or out User, I want to be able to view a selection or list of answers/questions
-When I’m on the search page
-I can view 10 of the most recently posted questions based on a query
-So that I can read and interact with the questions and answers of helpful stray cats on specific questions/answers
+ - Read
+    - As a logged in or out User, I want to be able to view a selection or list of answers/questions
+    - When I’m on the search page
+       - I can view 10 of the most recently posted questions based on a query
+         - So that I can read and interact with the questions and answers of helpful stray cats on specific questions/answers
 
-Update
-	As a logged in User, I want to be able to change my search query (possibly just considered another create request)
-When I’m on the search page
-I can edit a search history to searches that I have made
-So I can have an accurate representation of my question/answer searches
+ - Update
+    - As a logged in User, I want to be able to change my search query
+      - When I’m on the search page
+        - I can edit a search history to searches that I have made
+          - So I can have an accurate representation of my question/answer searches
 
-Delete
-As a logged in User, I want to be able to delete my search query history.
-When I am on the search page
-I can view 10 of my most recent searches
-So that I can, as a private minded cat, delete my search history
+ - Delete
+     - As a logged in User, I want to be able to delete my search query history.
+        - When I am on the search page
+          - I can view 10 of my most recent searches
+          - So that I can, as a private minded cat, delete my search history
 
 
 
