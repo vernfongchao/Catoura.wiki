@@ -14,11 +14,5 @@ When in a specific question page, The user can add, delete, or update their answ
 * **_POST /answers/:id_**
 * **_PUT /answers/:id_**
 * **_DELETE /answers/:id_**
-* **_POST /comments/:id_**
-* **_PUT /comments/:id_**
-* **_DELETE /comments/:id_**
-* **_POST /upvote_**
-* **_DELETE /upvote_**
-* **_POST /downvote_**
-* **_DELETE /downvote_**
+
 
