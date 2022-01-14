@@ -35,7 +35,7 @@ Topics
 | title | string | unique, not null |
 | user_id | int | ref: > cats.id |
 
-Questionstopics
+Questions_Topics
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
@@ -57,28 +57,28 @@ Replies
 | user_id | int | ref: > cats.id |
 | comment_id | int | ref: > comments.id |
 
-Questionsupvote
+Questions_Upvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats_id not null |
 | question_id | int | ref: > questions.id |
 
-Questionsdownvote
+Questions_Downvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats.id not null |
 | question_id | int | ref: > questions.id |
 
-Answersupvote
+Answers_Upvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats.id not null |
 | answer_id | int | ref: > answers.id |
 
-Answersdownvote
+Answers_Downvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
