@@ -1,4 +1,4 @@
-User story 0: Signing up
+# User story 0: Signing up
 
 As a non authorized user I should be able to create an account.
 	I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/topics
@@ -9,12 +9,12 @@ When signing up I should be prompted to enter a first name, last name, username,
 
 If I unsuccessfully try to sign up. It should refresh the page with the info already semi filled and then have an array of errors listed.
 
-	I want to feel like my account is safe so if i shouldnt be able to create my account     with false information nor having my account being able to be logged into with false information.
+	I want to feel like my account is safe so if i shouldn't be able to create my account     with false information nor having my account being able to be logged into with false information.
 
 
-Bonus: When signing up i should be prompted to choose a few topics
+### Bonus: When signing up i should be prompted to choose a few topics
 
-User Story 1: Login
+# User Story 1: Login
 
 As an unauthorized user, I want to be able to login to the website 
 As a user i want to login so i have my own personalized question feed and ask questions
@@ -26,7 +26,7 @@ As a user, I should have an option to delete my account in my edit page.
 As a user I want to be able to delete my account if I feel like I no longer want to use this app.
 
 
-User Story 2: Questions
+# User Story 2: Questions
 
 Create: As an authorized user I should be able to post questions.
 	If I have a question that I can't answer myself or through research. If possible I would like to see if other people would have answers to my question.
@@ -44,7 +44,7 @@ Delete: As an authorized user I should be able to delete my questions
 	As a user if I ask a stupid question i should be able to delete it.
 
 
-User Story 3: Answers
+# User Story 3: Answers
 As a logged-in user I want to be able to reply to questions other Users have posted in order answer their doubts, add details to the question if I also have the same doubt, or support other answers a question might already have.
 As a logged-in user, I want to be able to see a list of my answers.
 	So I can navigate to questions that I have replied to
@@ -64,7 +64,7 @@ What happens when a logged out user tries to answer?
 Redirect back to /question:id(\\d+)
 
 
-User Story 4: Topics
+# User Story 4: Topics
 As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
 
 How are topics displayed to all users?
@@ -82,7 +82,7 @@ Answers will have the same topic to the question in which they are pertaining to
 
 When navigating to a page with a topic that does not exist, it will display a Page Not Found. 
 
-User Story 5: Search Bar
+# User Story 5: Search Bar
 
 Create
 	As a logged in or out User I want to be able to be able use a search bar
