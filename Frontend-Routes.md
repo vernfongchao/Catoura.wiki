@@ -45,10 +45,10 @@ Page to a specific question
 * **_Post /answers_**
 * **_Put /answers/:id_**
 * **_Delete /answers/:id_**
-* **_Post /questions/id/upvote_**
-* **_Delete /questions/id/upvote_**
-* **_Post /answers/id/downvote_**
-* **_Delete /answers/id/downvote_**
+* **_Post /questions/:id/upvote_**
+* **_Delete /questions/:id/upvote_**
+* **_Post /answers/:id/downvote_**
+* **_Delete /answers/:id/downvote_**
 
 
 
