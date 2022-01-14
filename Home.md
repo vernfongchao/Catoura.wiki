@@ -10,6 +10,8 @@ List of features needed for the, MVP, also known as minimum viable product,
 
 ## [User Stories](https://github.com/vernfongchao/Catoura/wiki/User-Stories)
 
+List of user stories for each feature
+
 ## [API Documentation](https://github.com/vernfongchao/Catoura/wiki/API-Documentation)
 
 ## [Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
