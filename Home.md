@@ -2,7 +2,7 @@ Welcome to the Catoura wiki!
 
 This project is based off of [Quora](https://www.quora.com/) but for cats!
 
-Catuora, a [Quora](https://www.quora.com/) clone, is a forum with a certain social media aspect. 
+Catuora, a [Quora](https://www.quora.com/) clone, is a forum with a certain social media aspect. This application allow users to post questions and answers can be viewed by others
 
 ## [Feature List](https://github.com/vernfongchao/Catoura/wiki/MVP-Feature-List)
 
