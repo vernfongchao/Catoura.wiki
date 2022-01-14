@@ -8,4 +8,6 @@ This project is based off of [Quora](https://www.quora.com/) but for cats!
 
 ## [API Documentation](https://github.com/vernfongchao/Catoura/wiki/API-Documentation)
 
-##[Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
+## [Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
+
+## [Frontend Routes](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes)
