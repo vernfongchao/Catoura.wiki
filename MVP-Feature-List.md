@@ -33,7 +33,6 @@ Bonus Feature:
  - Logged In or Out users can get a path to comments made to answers
  - Logged in Users can edit/remove comments
 
-Bonus: Protected comments (jwt)
 
 ### 4. Topics/Tags
  - Logged in users can add a predefined tag to their own questions
