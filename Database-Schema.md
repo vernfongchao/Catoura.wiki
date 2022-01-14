@@ -1,4 +1,4 @@
-![Database Tables](https://i.ibb.co/fqxR0KF/Tables-V1-0.png)Database Schema
+![Database Tables](https://i.ibb.co/fqxR0KF/Tables-V1-0.png)
 
 Cats
 | column name | data type | details |
