@@ -71,7 +71,7 @@ Delete Questions
 
 - When navigating to a page with a topic that does not exist, it will display a Page Not Found. 
 
-# Search Bar
+# Search Page
 
  - Create
     - As a logged in or out User I want to be able to be able use a search bar on a search page
