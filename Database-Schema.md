@@ -6,6 +6,7 @@ Cats
 | id | integer | pk, increment, not null |
 | firstName | string | not null |
 | lastName | string | not null |
+| username | string | unique, not null, maxLength:20 |
 | email | string | unique, not null |
 | hashedPassword | string | not null |
 | favFood | string | not null |
