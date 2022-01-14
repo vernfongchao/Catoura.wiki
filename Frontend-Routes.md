@@ -50,7 +50,7 @@ This is a question's detail page. In this page we will be able to see the questi
 * **_Delete /comments/:id_**
 * **_Post /questionvotes_**
 * **_Delete /questionvotes/:id_**
-* **_Post /answervotes**
+* **_Post /answervotes_**
 * **_Delete /answervotes/:id_**
 
 
