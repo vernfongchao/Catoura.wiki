@@ -5,3 +5,5 @@ This project is based off of [Quora](https://www.quora.com/) but for cats!
 ## [Feature List](https://github.com/vernfongchao/Catoura/wiki/MVP-Feature-List)
 
 ## [User Stories](https://github.com/vernfongchao/Catoura/wiki/User-Stories)
+
+## [API Documentation](https://github.com/vernfongchao/Catoura/wiki/API-Documentation)
