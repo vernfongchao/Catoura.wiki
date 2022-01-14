@@ -57,16 +57,37 @@ replies
 | user_id | int | ref: > cats.id |
 | comment_id | int | ref: > comments.id |
 
-catsupvotequestion
+questionupvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats_id not null |
 | question_id | int | ref: > questions.id |
 
-catsdownvotequestion
+questiondownvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats_id not null |
 | question_id | int | ref: > questions.id |
+
+answerupvote
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| user_id | int | ref: > cats_id not null |
+| answer_id | int | ref: > answers.id |
+
+answerdownvote
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| user_id | int | ref: > cats_id not null |
+| answer_id | int | ref: > answers.id |
+
+topics
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| title | string | ref: > answers.id |
+| user_id | int | ref: > cats_id not null |
