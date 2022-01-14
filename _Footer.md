@@ -9,7 +9,7 @@ When signing up I should be prompted to enter a first name, last name, username,
 
 If I unsuccessfully try to sign up. It should refresh the page with the info already semi filled and then have an array of errors listed.
 
-	I want to feel like my account is safe so if i shouldn't be able to create my account     with false information nor having my account being able to be logged into with false information.
+I want to feel like my account is safe so if i shouldn't be able to create my account with false information nor having my account being able to be logged into with false information.
 
 
 ### Bonus: When signing up i should be prompted to choose a few topics
