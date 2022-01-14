@@ -21,6 +21,8 @@ This page displays a sign-up form
 Question Page
 This page displays a list of questions
 * **_Get /questions_**
+* **_GET /questions/:id**
+* **_Delete /questions/:id**
 
 ## [/questions/question-form](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
 Question Form Page
@@ -30,8 +32,16 @@ Question Form Page
 
 ## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
 Page to a specific question
+* **_Get /questions/:id_**
+* **_Delete /questions/:id_**
+* **_Post /questions/id/answers_**
+* **_Post /questions/id/upvote_**
+* **_Delete /questions/id/upvote_**
+* **_Post /questions/id/downvote_**
+* **_Delete /questions/id/downvote_**
+* **_Post /answers_**
+* **_Delete /answers_**
 
-* **_Get /questions/:id
-* **_Post /questions_**
+## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
 
 
