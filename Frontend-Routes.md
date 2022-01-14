@@ -54,7 +54,7 @@ This is a question's detail page. In this page we will be able to see the questi
 * **_Post /answervotes_**
 * **_Delete /answervotes/:id_**
 
-## [/topics](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topic)
+## [/topics](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topics)
 
 This page displays a list of questions
 
