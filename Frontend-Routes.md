@@ -47,8 +47,8 @@ Page to a specific question
 * **_Delete /answers/:id_**
 * **_Post /questions/id/upvote_**
 * **_Delete /questions/id/upvote_**
-* **_Post /questions/id/downvote_**
-* **_Delete /questions/id/downvote_**
+* **_Post /answers/id/downvote_**
+* **_Delete /answers/id/downvote_**
 
 
 
