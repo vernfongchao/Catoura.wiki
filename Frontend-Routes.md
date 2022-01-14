@@ -21,8 +21,8 @@ This page displays a sign-up form
 Question Page
 This page displays a list of questions
 * **_Get /questions_**
-* **_GET /questions/:id**
-* **_Delete /questions/:id**
+* **_GET /questions/:id_**
+* **_Delete /questions/:id_**
 
 ## [/questions/question-form](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
 Question Form Page
