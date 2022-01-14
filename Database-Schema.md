@@ -1,6 +1,6 @@
 Database Schema
 
-cats
+Cats
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
@@ -11,45 +11,45 @@ cats
 | favFood | string | not null |
 | created_at | timestamp | not null |
 
-questions
+Questions
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | title | string | not null |
 | content | string | not null |
-| user_id | int | ref: > cats_id |
+| user_id | int | ref: > cats.id |
 | created_at | timestamp | not null |
 
-answers
+Answers
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | content | string | not null |
-| user_id | int | ref: > cats_id |
-| questions_id | int | ref: > questions_id not null |
+| user_id | int | ref: > cats.id |
+| questions_id | int | ref: > questions.id not null |
 
-topics
+Topics
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | title | string | unique, not null |
-| user_id | int | ref: > cats_id |
+| user_id | int | ref: > cats.id |
 
-questiontopics
+Questionstopics
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
-| question_id | int | ref: > questions _id not null |
-| topic_id | int | ref: > topics_id |
+| question_id | int | ref: > questions.id not null |
+| topic_id | int | ref: > topics.id |
 
-comments
+Comments
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
-| user_id | int | ref: > cats_id not null |
+| user_id | int | ref: > cats.id not null |
 | answer_id | int | ref: > answers.id |
 
-replies
+Replies
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
@@ -57,31 +57,31 @@ replies
 | user_id | int | ref: > cats.id |
 | comment_id | int | ref: > comments.id |
 
-questionupvote
+Questionsupvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats_id not null |
 | question_id | int | ref: > questions.id |
 
-questiondownvote
+Questionsdownvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
-| user_id | int | ref: > cats_id not null |
+| user_id | int | ref: > cats.id not null |
 | question_id | int | ref: > questions.id |
 
-answerupvote
+Answersupvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
-| user_id | int | ref: > cats_id not null |
+| user_id | int | ref: > cats.id not null |
 | answer_id | int | ref: > answers.id |
 
-answerdownvote
+Answersdownvote
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
-| user_id | int | ref: > cats_id not null |
+| user_id | int | ref: > cats.id not null |
 | answer_id | int | ref: > answers.id |
 
