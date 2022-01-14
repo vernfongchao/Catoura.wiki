@@ -87,7 +87,7 @@ Answers will have the same topic to the question in which they are pertaining to
 
 When navigating to a page with a topic that does not exist, it will display a Page Not Found. 
 
-# User Story 5: Search Bar
+# Search Bar
 
 Create
 	As a logged in or out User I want to be able to be able use a search bar
