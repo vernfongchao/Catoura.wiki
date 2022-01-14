@@ -33,7 +33,7 @@ This page displays a list of questions
 ## [/questions/question-form](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
 Question Form Page
 
-* **_Get /questions/question-form_**
+* **_Get /questions/new_**
 * **_Post /questions_**
 
 ## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsid)
