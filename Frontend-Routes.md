@@ -50,13 +50,5 @@ Page to a specific question
 * **_Post /questions/id/downvote_**
 * **_Delete /questions/id/downvote_**
 
-## [/activity](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsid)
-A page to see the top 10 most recent answers and/or comments you have made.
-
-* **_Get /question/:id_**
-* **_Get /activity_**
-* **_Get /questions/:id_**
-* **_Delete /answers/:id_**
-* **_Delete /comment/:id_**
 
 
