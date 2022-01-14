@@ -1,4 +1,4 @@
-# User story 0: Signing up
+# Signing up
 
 As a non authorized user I should be able to create an account.
 	I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/topics
@@ -14,7 +14,7 @@ I want to feel like my account is safe so if i shouldn't be able to create my ac
 
 When signing up i should be prompted to choose a few topics
 
-# User Story 1: Login
+# Login
 
 As an unauthorized user, I want to be able to login to the website 
 As a user i want to login so i have my own personalized question feed and ask questions
@@ -32,7 +32,7 @@ I can click on a Demo User button to log me in and allow me access as a normal u
 So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
-# User Story 2: Questions
+# Questions
 
 Create: As an authorized user I should be able to post questions.
 	If I have a question that I can't answer myself or through research. If possible I would like to see if other people would have answers to my question.
@@ -50,7 +50,7 @@ Delete: As an authorized user I should be able to delete my questions
 	As a user if I ask a stupid question i should be able to delete it.
 
 
-# User Story 3: Answers
+# Answers
 As a logged-in user I want to be able to reply to questions other Users have posted in order answer their doubts, add details to the question if I also have the same doubt, or support other answers a question might already have.
 As a logged-in user I want to be able to see a list of my answers with questions they belong to, so I can navigate to those especific questions.
 As a logged-in user I want to be able to edit or delete answers I have posted.
@@ -69,7 +69,7 @@ What happens when a logged out user tries to answer?
 Redirect back to /question:id(\\d+)
 
 
-# User Story 4: Topics
+# Topics
 As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
 
 How are topics displayed to all users?
@@ -119,7 +119,7 @@ So that I can, as a private minded cat, delete my search history
 
 
 
-# User Story 6: Upvotes
+# Upvotes
 
 
 As a user I want to be able to upvote or downvote question and/or answers 
