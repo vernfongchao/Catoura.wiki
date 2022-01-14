@@ -12,7 +12,7 @@ If I unsuccessfully try to sign up. It should refresh the page with the info alr
 I want to feel like my account is safe so if i shouldn't be able to create my account with false information nor having my account being able to be logged into with false information.
 
 
-### Bonus: When signing up i should be prompted to choose a few topics
+When signing up i should be prompted to choose a few topics
 
 # User Story 1: Login
 
