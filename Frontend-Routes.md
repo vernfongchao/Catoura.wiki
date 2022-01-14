@@ -28,7 +28,8 @@ This page displays a list of questions
 
 * **_Get /questions_**
 * **_Get /questions/:id_**
-* **_Delete /questions/:id_**
+API routes
+    * **_Delete /questions/:id_**
 
 ## [/questions/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
 Question Form Page
@@ -49,7 +50,7 @@ This is a question's detail page. In this page we will be able to see the questi
 * **_Delete /questionvotes/:id_**
 * **_Post /answervotes_**
 * **_Delete /answervotes/:id_**
-* API routes
+API routes
     * **_Post /answers_**
     * **_Put /answers/:id_**
     * **_Delete /answers/:id_**
