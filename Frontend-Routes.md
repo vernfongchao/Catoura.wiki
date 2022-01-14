@@ -60,7 +60,7 @@ This page displays a list of questions
 
 * **_Get /topics_**
 * **_Get /topics/:id_**
-* **_Delete /questions/:id_**
+* **_Delete /topics/:id_**
 
 ## [/topics/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topicsid)
 
