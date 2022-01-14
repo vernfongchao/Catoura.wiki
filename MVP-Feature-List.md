@@ -46,4 +46,5 @@ Bonus: Protected comments (jwt)
  - All users can search for questions
 
 Bonus: Upvotes, order questions by popularity
+
 Bonus: Replies to comments
