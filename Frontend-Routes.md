@@ -24,13 +24,13 @@ This page displays a list of questions
 * **_GET /questions/:id**
 * **_Delete /questions/:id**
 
-## [/questions/question-form](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
+## [/questions/question-form](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question-form)
 Question Form Page
 
 * **_Get /questions/question-form_**
 * **_Post /questions_**
 
-## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
+## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#id)
 Page to a specific question
 * **_Get /questions/:id_**
 * **_Delete /questions/:id_**
