@@ -62,6 +62,8 @@ This page displays a list of questions
 * **_Get /topics/:id_**
 * **_Delete /topics/:id_**
 
+## [/topics/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topics)
+
 ## [/topics/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topicsid)
 
 This page displays a list of questions associated to a topic
