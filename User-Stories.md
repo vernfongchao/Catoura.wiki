@@ -25,6 +25,12 @@ As a user I wanted to update my information because not everything would be upda
 As a user, I should have an option to delete my account in my edit page. 
 As a user I want to be able to delete my account if I feel like I no longer want to use this app.
 
+## Demo User
+As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+When I'm on either the /signup or /login pages:
+I can click on a Demo User button to log me in and allow me access as a normal user.
+So that I can test the site's features and functionality without needing to stop and enter credentials.
+
 
 # User Story 2: Questions
 
