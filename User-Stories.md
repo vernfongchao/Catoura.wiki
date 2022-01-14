@@ -56,20 +56,6 @@ As a logged-in user I want to be able to edit or delete answers I have posted.
 
 As a logged-in user I will be able to upvote any answer I like or find useful or important,  also I will be able to downvote an answer I dislike or find untrue or inappropriate.
 
-
-How do users submit an answer?
-One in the question homepage there should be a button to get the form to answer-form
-
-Where do users get redirected after submitting an answer?
-/question/id(\\d+)
-What routes should we use for answers?
-‘/answer’
-
-What happens when a logged out user tries to answer?
-/users/login
-Redirect back to /question:id(\\d+)
-
-
 # Topics
 As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
 
