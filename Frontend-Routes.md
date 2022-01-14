@@ -61,10 +61,12 @@ This page displays a list of questions
 * **_Get /topics_**
 * **_Get /topics/:id_**
 * **_Delete /questions/:id_**
-## [/topics/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topics)
+
+## [/topics/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topicsid)
 
 This page displays a list of questions associated to a topic
 
 * **_Get /topics/:id_**
+* **_Get /questions/:id_**
 
 
