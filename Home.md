@@ -14,6 +14,8 @@ List of user stories for each feature
 
 ## [API Documentation](https://github.com/vernfongchao/Catoura/wiki/API-Documentation)
 
+API routes that return JSON and that will be used by the frontend routes
+
 ## [Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
 
 ## [Frontend Routes](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes)
