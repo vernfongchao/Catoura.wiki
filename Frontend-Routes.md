@@ -21,8 +21,17 @@ This page displays a sign-up form
 Question Page
 This page displays a list of questions
 * **_Get /questions_**
+
+## [/questions/question-form](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
+Question Form Page
+
+* **_Get /questions/question-form_**
 * **_Post /questions_**
 
-## [/questions/](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
+## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question/)
+Page to a specific question
+
+* **_Get /questions/:id
+* **_Post /questions_**
 
 
