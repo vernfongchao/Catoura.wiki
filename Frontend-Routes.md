@@ -1,6 +1,7 @@
 # User-facing routes
 
-Frontend Routes
+Frontend Routes:
+
 ## [/](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#)
 Home Page
 This page displays a Home page to sign up or login
