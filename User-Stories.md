@@ -59,6 +59,8 @@ Delete Questions
 # Topics
  - As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
 
+ - As a logged in User, I should be able to add my own topic to a question.
+
  - As a logged in User, my homepage will display a list of Topics that were pre-selected on the left of the page. I will be able to add a topic to the pre-selected group of topics on the left.
 
  - Viewing a question
