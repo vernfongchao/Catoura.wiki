@@ -13,13 +13,12 @@ Catoura, a Quora clone, is a websit for cats to post questions, answer questions
 
 ### 2. Questions
  - Logged-in Users can post questions
- - Post questions
-Get their history of questions get /username/question/id
-Edit/Remove their question
-All Users Can:
-Read questions
+ - Logged-in Users can get their history of questions
+ - Logged-in Users can edit/remove their question
+ - All Users can read questions
+
 Bonus Feature:
-Forum can include pictures
+ - Forum can include pictures
 
 
 
