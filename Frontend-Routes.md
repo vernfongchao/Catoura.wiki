@@ -48,10 +48,10 @@ This is a question's detail page. In this page we will be able to see the questi
 * **_Post /comments_**
 * **_Put /comments/:id_**
 * **_Delete /comments/:id_**
-* **_Post /questions/:id/upvote_**
-* **_Delete /questions/:id/upvote_**
-* **_Post /answers/:id/downvote_**
-* **_Delete /answers/:id/downvote_**
+* **_Post /questionvotes_**
+* **_Delete /questionvotes/:id_**
+* **_Post /answervotes**
+* **_Delete /answervotes/:id_**
 
 
 
