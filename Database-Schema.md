@@ -85,9 +85,3 @@ answerdownvote
 | user_id | int | ref: > cats_id not null |
 | answer_id | int | ref: > answers.id |
 
-topics
-| column name | data type | details |
-| ----------- | ----------- | -----------|
-| id | integer | pk, increment, not null |
-| title | string | unique, not null |
-| user_id | int | ref: > cats_id not null |
