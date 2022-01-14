@@ -33,34 +33,33 @@
 
 # Questions
 
-Create: As an authorized user I should be able to post questions.
-	If I have a question that I can't answer myself or through research. If possible I would like to see if other people would have answers to my question.
+Create Questions 
+ - As an authorized user I should be able to post questions.
+	- If I have a question that I can't answer myself or through research. If possible I would like to see if other people would have answers to my question.
 
-As an non- authorized user If I try to post a question I should be routed to the default home page that will display to either log in or sign up.
-	Asking a question is a user function so i should sign up/ login to be able to post question
+ - As a non- authorized user If I try to post a question I should be routed to the default home page that will display to either log in or sign up. Asking a question is a user function so i should sign up/ login to be able to post question
 
-View: As an authorized or non-authorized user I should be able to see questions, answers and comments. 
-	Even if I'm not logged in, if I see a question that's already been asked I wouldn't need to go and post the same questions.
+Read Questions
+ - As an authorized or non-authorized user I should be able to see questions, answers and comments. Even if I'm not logged in, if I see a question that's already been asked I wouldn't need to go and post the same questions.
 	
-Update: As an authorized user I should be able to edit my questions.
-	If there's a mistake or if there's new information I may have about my question I should be able to change it.
+Update Questions
+- As an authorized user I should be able to edit my questions. If there's a mistake or if there's new information I may have about my question I should be able to change it.
 
-Delete: As an authorized user I should be able to delete my questions
-	As a user if I ask a stupid question i should be able to delete it.
+Delete Questions
+- As an authorized user I should be able to delete my questions. As a user if I no longer need the answer to a question I should be able to delete it.
 
 
 # Answers
-As a logged-in user I want to be able to reply questions other Users have posted in order to answer their doubts, add details to the question if I also have the same doubt, or support other answers a question might already have.
-As a logged-in user, I want to be able to see a list of my answers so I can navigate to questions that I have replied to.
-As a logged-in user I want to be able to edit or delete answers I have posted.
+ - As a logged-in user I want to be able to reply to questions other Users have posted in order to answer their doubts, add details to the question if I also have the same doubt, or support other answers a question might already have.
+ - As a logged-in user, I want to be able to see a list of my answers so I can navigate to questions that I have replied to.
+ - As a logged-in user I want to be able to edit or delete answers I have posted.
 
-As a logged-in user I will be able to upvote any answer I like or find useful or important,  also I will be able to downvote an answer I dislike or find untrue or inappropriate.
+ - As a logged-in user I will be able to upvote any answer I like or find useful or important,  also I will be able to downvote an answer I dislike or find untrue or inappropriate.
 
 # Topics
-As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
+ - As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
 
-As a logged in User, my homepage will display a list of Topics that were pre-selected on the left of the page. I will be able to add a topic to the pre-selected group of topics on the left. 
-As a logged in User, If I want to see all topics, I would navigate to /topics which will display a list of links pertaining a route to /topics/:id(\\+d)/questions
+ - As a logged in User, my homepage will display a list of Topics that were pre-selected on the left of the page. I will be able to add a topic to the pre-selected group of topics on the left.
 
 When viewing a question:
 A pre-selected group of topics (for the Logged-in or Logged-out User) will be listed on the left, and a list of Related Topics will be listed on the right.
