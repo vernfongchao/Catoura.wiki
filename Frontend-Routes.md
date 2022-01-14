@@ -37,7 +37,7 @@ Question Form Page
 * **_Post /questions_**
 
 ## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsid)
-Page to a specific question
+This is a question's detail page. In this page we will be able to see the question, its answers, 
 
 * **_Get /questions/:id_**
 * **_Put /questions/:id_**
@@ -45,6 +45,9 @@ Page to a specific question
 * **_Post /answers_**
 * **_Put /answers/:id_**
 * **_Delete /answers/:id_**
+* **_Post /comments_**
+* **_Put /comments/:id_**
+* **_Delete /comments/:id_**
 * **_Post /questions/:id/upvote_**
 * **_Delete /questions/:id/upvote_**
 * **_Post /answers/:id/downvote_**
