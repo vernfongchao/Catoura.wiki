@@ -3,8 +3,8 @@
 Frontend Routes:
 
 ## [/](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#)
-Home Page
-This page displays a Home page to sign up or login
+Landing Page
+This page displays a landing page to sign up or login
 
 * **_Get /_**
 
@@ -22,7 +22,7 @@ This page displays a sign-up form
 * **_Get /signup_**
 * **_Post /signup_**
 
-## [/questions](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
+## [/](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
 Question Page
 This page displays a list of questions
 
