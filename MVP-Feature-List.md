@@ -35,10 +35,10 @@ Bonus Feature:
 
 
 ### 4. Topics
- - Logged in users can add a predefined tag to their own questions
- - Logged in users can remove their own tags to their own questions
- - All users can click on a topic/tag to view a list of questions that has that topic/tag
- - Logged in users can assign and/or create a tag to a question	
+ - Logged in users can add a predefined topic to their own questions
+ - Logged in users can remove their own topics to their own questions
+ - All users can click on a topic to view a list of questions that has that topic
+ - Logged in users can assign and/or create a topic to a question	
 
 
 ### 5. Search Questions
