@@ -46,10 +46,9 @@ Delete: As an authorized user I should be able to delete my questions
 
 # User Story 3: Answers
 As a logged-in user I want to be able to reply to questions other Users have posted in order answer their doubts, add details to the question if I also have the same doubt, or support other answers a question might already have.
-As a logged-in user, I want to be able to see a list of my answers.
-	So I can navigate to questions that I have replied to
-As a logged-in user I want to be able to edit answers I have posted in order to update/fix the answer for various reasons.
-As a logged-in user I will be able to update or delete answers I have posted, additionally I can upvote or reply to any answer I’d like to. 
+As a logged-in user I want to be able to see a list of my answers with questions they belong to, so I can navigate to those especific questions.
+As a logged-in user I want to be able to edit or delete answers I have posted.
+As a logged-in user I will be able to upvote or reply to any answer I’d like to. 
 
 How do users submit an answer?
 One in the question homepage there should be a button to get the form to answer-form
