@@ -1,35 +1,34 @@
 # Signing up
 
-As a non authorized user I should be able to create an account.
-	I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/topics
+ - As a non authorized user I should be able to create an account.
+      - I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/topics
 
-As a non authorized user who doesn't have an account I should have a link to the sign up form.
+ - As a non authorized user who doesn't have an account I should have a link to the sign up form.
 
-When signing up I should be prompted to enter a first name, last name, username, email address, password, confirm password and a button to submit and redirect to the home feed page. 
+ - When signing up I should be prompted to enter a first name, last name, username, email address, password, confirm password and a button to submit and redirect to the home feed page. 
 
-If I unsuccessfully try to sign up. It should refresh the page with the info already semi filled and then have an array of errors listed.
+ - If I unsuccessfully try to sign up. It should refresh the page with the info already semi filled and then have an array of errors listed.
 
-I want to feel like my account is safe so if i shouldn't be able to create my account with false information nor having my account being able to be logged into with false information.
+ - I want to feel like my account is safe so if i shouldn't be able to create my account with false information nor having my account being able to be logged into with false information.
 
 
-When signing up i should be prompted to choose a few topics
+ - When signing up i should be prompted to choose a few topics
 
 # Login
 
-As an unauthorized user, I want to be able to login to the website 
-As a user i want to login so i have my own personalized question feed and ask questions
+ - As an unauthorized user, I want to be able to login to the website 
+ - As a user i want to login so i have my own personalized question feed and ask questions
 
-Once Logged in, i should have a link to be able to update my information. 
-As a user I wanted to update my information because not everything would be updated from since i created my user
+ - Once Logged in, I should have a link to be able to update my information. 
+ - As a user I wanted to update my information because not everything would be updated from since i created my user
 
-As a user, I should have an option to delete my account in my edit page. 
-As a user I want to be able to delete my account if I feel like I no longer want to use this app.
+ - As a user, I should have an option to delete my account in my edit page. 
+ - As a user I want to be able to delete my account if I feel like I no longer want to use this app.
 
 ## Demo User
-As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-When I'm on either the /signup or /login pages:
-I can click on a Demo User button to log me in and allow me access as a normal user.
-So that I can test the site's features and functionality without needing to stop and enter credentials.
+ - As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+   - When I'm on either the /signup or /login pages:
+       - I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
 # Questions
