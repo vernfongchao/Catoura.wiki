@@ -1,17 +1,19 @@
 MVP - Feature List
 
-1. New account creation, log in, log out, and guest/demo login
+Catoura, a Quora clone, is a websit for cats to post questions, answer questions, and engage in light discussion.
 
-Users can sign up, log in, and log out.
-Users can use a demo log in to try the site.
-Users can't use certain features without logging in (like posting questions/comments/answers).
-Logged in users are directed to their profile page which displays their questions.
-Logged out users are directed to a page displaying several recent/popular questions
+### 1. New account creation, log in, log out, and guest/demo login
+
+ - Users can sign up, log in, and log out.
+ - Users can use a demo log in to try the site.
+ - Users can't use certain features without logging in (like posting questions/comments/answers).
+ - Logged in users are directed to their profile page which displays their questions.
+ - Logged out users are directed to a page displaying several recent/popular questions
 
 
-2. Questions/
-Logged-in Users can:
-Post questions
+### 2. Questions
+ - Logged-in Users can post questions
+ - Post questions
 Get their history of questions get /username/question/id
 Edit/Remove their question
 All Users Can:
