@@ -46,5 +46,5 @@ comments
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
-| content | int | ref: > questions _id not null |
-| topic_id | int | ref: > topics_id |
+| user_id | int | ref: > cats_id not null |
+| answer_id | int | ref: > answers.id |
