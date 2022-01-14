@@ -6,6 +6,8 @@ These routes are designed to only change the DOM without needing to refresh the 
 
 ## /questions
 When in the questions page, The user can delete a question that they have made and update the list to delete without needing to refresh the page
+* **_POST /questions/_**
+* **_Put /questions/:id_**
 * **_DELETE /questions/:id_**
 
 ## /questions/:id
