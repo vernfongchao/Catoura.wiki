@@ -48,3 +48,11 @@ comments
 | id | integer | pk, increment, not null |
 | user_id | int | ref: > cats_id not null |
 | answer_id | int | ref: > answers.id |
+
+replies
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| content | string | not null |
+| user_id | int | ref: > cats.id |
+| comment_id | int | ref: > comments.id |
