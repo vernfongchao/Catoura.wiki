@@ -30,7 +30,7 @@ This page displays a list of questions
 * **_GET /questions/:id_**
 * **_Delete /questions/:id_**
 
-## [/questions/question-form](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
+## [/questions/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
 Question Form Page
 
 * **_Get /questions/new_**
