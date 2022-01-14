@@ -42,18 +42,17 @@ This is a question's detail page. In this page we will be able to see the questi
 * **_Get /questions/:id_**
 * **_Put /questions/:id_**
 * **_Delete /questions/:id_**
+* **_Post /comments_**
+* **_Put /comments/:id_**
+* **_Delete /comments/:id_**
+* **_Post /questionvotes_**
+* **_Delete /questionvotes/:id_**
+* **_Post /answervotes_**
+* **_Delete /answervotes/:id_**
 * API routes
     * **_Post /answers_**
     * **_Put /answers/:id_**
     * **_Delete /answers/:id_**
-    * **_Post /comments_**
-    * **_Put /comments/:id_**
-    * **_Delete /comments/:id_**
-    * **_Post /questionvotes_**
-    * **_Delete /questionvotes/:id_**
-    * **_Post /answervotes_**
-    * **_Delete /answervotes/:id_**
-
 ## [/topics](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topics)
 
 This page displays a list of questions
