@@ -9,8 +9,7 @@ When in the questions page, The user can delete a question that they have made a
 * **_DELETE /questions/:id_**
 
 ## /questions/:id
-When in a specific question page, The user can add, delete, or update their answer they have made to a specific question without needing to refresh the page.
-The user can also add, delete, or update their comments made to an answer. The user can also add, delete, or update their like towards an answer
+When in a specific question page, The user can add, delete, or update their answer they have made to a specific question without needing to refresh the page. The user can also add, delete, or update their comments made to an answer. The user can also add, delete, or update their like towards an answer
 
 * **_POST /answers/:id_**
 * **_PUT /answers/:id_**
