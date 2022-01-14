@@ -36,7 +36,7 @@ Topics
 | title | string | unique, not null |
 | user_id | int | ref: > cats.id |
 
-Questions_Topics
+Question_Topics
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
