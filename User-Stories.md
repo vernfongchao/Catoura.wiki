@@ -72,7 +72,6 @@ Redirect back to /question:id(\\d+)
 # Topics
 As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
 
-How are topics displayed to all users?
 As a logged in User, my homepage will display a list of Topics that were pre-selected on the left of the page. I will be able to add a topic to the pre-selected group of topics on the left. 
 As a logged in User, If I want to see all topics, I would navigate to /topics which will display a list of links pertaining a route to /topics/:id(\\+d)/questions
 
