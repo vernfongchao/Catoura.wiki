@@ -30,7 +30,7 @@ Question Form Page
 * **_Get /questions/question-form_**
 * **_Post /questions_**
 
-## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#id)
+## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsid)
 Page to a specific question
 * **_Get /questions/:id_**
 * **_Delete /questions/:id_**
