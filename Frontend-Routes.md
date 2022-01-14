@@ -24,7 +24,7 @@ This page displays a sign-up form
 
 ## [/questions](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
 Question Page
-This page displays a list of questions
+This page displays a list of questions that have been made recently
 
 * **_Get /questions_**
 * **_Get /questions/:id_**
@@ -33,12 +33,13 @@ This page displays a list of questions
 
 ## [/questions/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
 Question Form Page
+A page that displays a form to create a new question
 
 * **_Get /questions/new_**
 * **_Post /questions_**
 
 ## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsid)
-This is a question's detail page. In this page we will be able to see the question, its answers, 
+This is a question's detail page.
 
 * **_Get /questions/:id_**
 * **_Put /questions/:id_**
@@ -56,14 +57,14 @@ This is a question's detail page. In this page we will be able to see the questi
     * **_Delete /answers/:id_**
 
 ## [/topics](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topics)
-
-This page displays a list of questions
+This page displays a list of topics
 
 * **_Get /topics_**
 * **_Get /topics/:id_**
 * **_Delete /topics/:id_**
 
 ## [/topics/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topicsnew)
+Topic form page
 This will be a page to create a new topic
 * **_Get /topics/new_**
 * **_Post /topics_**
