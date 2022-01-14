@@ -33,13 +33,22 @@ Question Form Page
 ## [/questions/:id](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsid)
 Page to a specific question
 * **_Get /questions/:id_**
+* **_Put /questions/:id_**
 * **_Delete /questions/:id_**
 * **_Post /answers_**
-* **_Delete /answers_**
+* **_Put /answers/:id_**
+* **_Delete /answers/:id_**
 * **_Post /questions/id/upvote_**
 * **_Delete /questions/id/upvote_**
 * **_Post /questions/id/downvote_**
 * **_Delete /questions/id/downvote_**
 
+## [/activity](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsid)
+A page to see the top 10 most recent answers and/or comments you have made.
+
+* **_Get /activity_**
+* **_Get /questions/:id_**
+* **_Delete /answers/:id_**
+* **_Delete /comment/:id_**
 
 
