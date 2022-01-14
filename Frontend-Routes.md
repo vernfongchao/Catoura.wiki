@@ -22,7 +22,7 @@ This page displays a sign-up form
 * **_Get /signup_**
 * **_Post /signup_**
 
-## [/](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
+## [/questions](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
 Question Page
 This page displays a list of questions
 
