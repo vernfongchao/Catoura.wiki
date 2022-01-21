@@ -37,7 +37,7 @@ Question Page
 This page displays a list of questions made by current logged in user
 
 * **_GET /questions/myquestions_**
-* **_Get /questions/:id/edit_**
+* **_GET /questions/:id/edit_**
 
 
 ## [/questions/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
