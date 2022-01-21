@@ -2,7 +2,7 @@ MVP - Feature List
 
 Catoura, a Quora clone, is a website for cats to post questions, answer questions, and engage in light discussion.
 
-### 1. New account creation, log in, log out, and guest/demo login
+### 1. New account creation, log in, log out, and demo login
 
  - Users can sign up, log in, and log out.
  - Users can use a demo log in to try the site.
