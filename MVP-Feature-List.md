@@ -6,7 +6,7 @@ Catoura, a Quora clone, is a website for cats to post questions, answer question
 
  - Users can sign up, log in, and log out.
  - Users can use a demo log in to try the site.
- - Users can't use certain features without logging in (like posting questions/comments/answers).
+ - Users can't use certain features without logging in (questions, comments, answers).
  - Logged in users are directed to their profile page which displays their questions.
  - Logged out users are directed to a page displaying recent questions
 
