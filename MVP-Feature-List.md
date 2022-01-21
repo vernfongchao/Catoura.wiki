@@ -1,6 +1,6 @@
 MVP - Feature List
 
-Catoura, a Quora clone, is a websit for cats to post questions, answer questions, and engage in light discussion.
+Catoura, a Quora clone, is a website for cats to post questions, answer questions, and engage in light discussion.
 
 ### 1. New account creation, log in, log out, and guest/demo login
 
@@ -8,42 +8,32 @@ Catoura, a Quora clone, is a websit for cats to post questions, answer questions
  - Users can use a demo log in to try the site.
  - Users can't use certain features without logging in (like posting questions/comments/answers).
  - Logged in users are directed to their profile page which displays their questions.
- - Logged out users are directed to a page displaying several recent/popular questions
+ - Logged out users are directed to a page displaying recent questions
 
 
 ### 2. Questions
  - Logged-in Users can post questions
- - Logged-in Users can get their history of questions
- - Logged-in Users can edit/remove their question
+ - Logged-in Users can view their previous questions
+ - Logged-in Users can edit or remove their questions
  - All Users can read questions
-
-Bonus Feature:
- - Forum can include pictures
-
-
-
 
 ### 3. Answers
  - Logged in Users can post answers
- - All Users can get answers
- - Logged in Users can edit/remove answers
+ - Logged in Users can edit or remove answers
+ - All Users can view answers
 	
-### 3.5 Comment to Answers
+### 4. Comment to Answers
  - Logged in Users can post comments to answers
  - Logged In or Out users can get a path to comments made to answers
  - Logged in Users can edit/remove comments
 
 
-### 4. Topics
+### 5. Topics
  - Logged in users can add a predefined topic to their own questions
  - Logged in users can remove their own topics to their own questions
  - All users can click on a topic to view a list of questions that has that topic
  - Logged in users can assign and/or create a topic to a question	
 
 
-### 5. Search Questions
- - All users can search for questions
-
-Bonus: Upvotes, order questions by popularity
-
-Bonus: Replies to comments
+### 6. Bonus Feature
+ - Logged in users can upvote questions
