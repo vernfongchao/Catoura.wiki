@@ -22,16 +22,23 @@ This page displays a sign-up form
 * **_GET /signup_**
 * **_POST /signup_**
 
-## [/questions](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
-Question Page
-This page displays a list of questions that have been made recently
+## [/questions]
+Question Collection page
+This page displays a list of all questions and topics made
 
 * **_GET /questions_**
 * **_GET /questions/:id_**
-* API routes
-    * **_POST /questions/_**
-    * **_PUT /questions/:id_**
-    * **_DELETE /questions/:id_**
+* **_GET /questions/new_**
+* **_GET /topics/:id_**
+
+
+## [/questions/myquestions](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
+Question Page
+This page displays a list of questions made by current logged in user
+
+* **_GET /questions/myquestions_**
+* **_Get /questions/:id/edit_**
+
 
 ## [/questions/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
 Question Form Page
@@ -53,14 +60,10 @@ This is a question's detail page.
 * **_DELETE /questionvotes/:id_**
 * **_POST /answervotes_**
 * **_DELETE /answervotes/:id_**
-* API routes
-    * **_POST /answers_**
-    * **_PUT /answers/:id_**
-    * **_DELETE /answers/:id_**
 
 ## [/topics](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topics)
 This page displays a list of topics
-
+API routes:
 * **_GET /topics_**
 * **_GET /topics/:id_**
 * **_DELETE /topics/:id_**
