@@ -2,11 +2,11 @@ Welcome to the Catoura wiki!
 
 This project is based off of [Quora](https://www.quora.com/) but for cats!
 
-Catoura, a [Quora](https://www.quora.com/) clone, is a forum with a certain social media aspect. This application allow users to post questions and answers that can be viewed by others
+Catoura, a [Quora](https://www.quora.com/) clone, is a forum application that allow users to post questions and answers that can be viewed by other cats.
 
 ## [Feature List](https://github.com/vernfongchao/Catoura/wiki/MVP-Feature-List)
 
-List of features needed for the, MVP, also known as minimum viable product, 
+List of features needed for the, MVP (Minimum Viable Product) 
 
 ## [User Stories](https://github.com/vernfongchao/Catoura/wiki/User-Stories)
 
