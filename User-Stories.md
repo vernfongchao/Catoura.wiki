@@ -27,12 +27,12 @@
 
 Create Questions 
  - As an authorized user I should be able to post questions.
-	- If I have a question that I can't answer myself or through research. If possible I would like to see if other people would have answers to my question.
+	- If I have a question that I can't answer myself or through research. I would like to see if other cats have answers to my questions.
 
- - As a non- authorized user If I try to post a question I should be routed to the default home page that will display to either log in or sign up. Asking a question is a user function so i should sign up/ login to be able to post question
+ - As a non-authorized user, if I navigate to the questions page, I should not be able to add a question, answer, or comment. Questions, answers, and comments are authorized user functions so I should sign up or login to be able to post questions, answers, or comments.
 
 Read Questions
- - As an authorized or non-authorized user I should be able to see questions, answers and comments. Even if I'm not logged in, if I see a question that's already been asked I wouldn't need to go and post the same questions.
+ - As an authorized or non-authorized user I should be able to see questions, answers and comments. Even if I'm not logged in, if I see a question that's already been asked I wouldn't need to go and post the same question.
 	
 Update Questions
 - As an authorized user I should be able to edit my questions. If there's a mistake or if there's new information I may have about my question I should be able to change it.
@@ -42,10 +42,9 @@ Delete Questions
 
 
 # Answers
- - As a logged-in user I want to be able to reply to questions other Users have posted in order to answer their doubts, add details to the question if I also have the same doubt, or support other answers a question might already have.
+ - As a logged-in user I want to be able to reply to questions other users have posted, add details to my answer if I also have the same question, or support other answers a question might already have.
  - As a logged-in user, I want to be able to see a list of my answers so I can navigate to questions that I have replied to.
  - As a logged-in user I want to be able to edit or delete answers I have posted.
-
  - As a logged-in user I will be able to upvote any answer I like or find useful or important,  also I will be able to downvote an answer I dislike or find untrue or inappropriate.
 
 # Topics
@@ -61,31 +60,4 @@ Delete Questions
  - When posting a question:
 	- The website will prompt me to attach a Topic to the question. This way the topics will be assigned to the questions. 
 
-- When navigating to a page with a topic that does not exist, it will display a Page Not Found. 
-
-# Search Page
-
- - Create
-    - As a logged in or out User I want to be able to be able use a search bar on a search page
-    - When I am on the search page
-    - I can write and submit a new search query
-       - So that I can find questions I am interested in
-       - So I can see a history of my previous searches
-
- - Read
-    - As a logged in or out User, I want to be able to view a selection or list of answers/questions
-    - When I’m on the search page
-       - I can view 10 of the most recently posted questions based on a query
-         - So that I can read and interact with the questions and answers of helpful stray cats on specific questions/answers
-
- - Update
-    - As a logged in User, I want to be able to change my search query
-      - When I’m on the search page
-        - I can edit a search history to searches that I have made
-          - So I can have an accurate representation of my question/answer searches
-
- - Delete
-     - As a logged in User, I want to be able to delete my search query history.
-        - When I am on the search page
-          - I can view 10 of my most recent searches
-          - So that I can, as a private minded cat, delete my search history
+- When navigating to a page with a topic that does not exist, it will display a Page Not Found.
