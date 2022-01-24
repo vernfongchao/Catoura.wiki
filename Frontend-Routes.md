@@ -26,7 +26,7 @@ This page displays a sign-up form
 * **_GET /signup_**
 * **_POST /signup_**
 
-## [/questions]
+## [/questions](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questions)
 Question Collection page
 this page displays all the questions a user have made.
 
