@@ -7,17 +7,20 @@
     - I want to have easy access to the page that allows me to signup for the website.
        - When signing up I should be prompted to enter a first name, last name, username, email address, password, confirm password and a button to submit and redirect to a home page. 
        - If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in.
+
     - I want to feel like my account is safe. My account should not be able to be logged into with false information.
 
 # Login
 
  - As an unauthorized user, I want to be able to login to the website to become and authorized user.
     - As a user I want to login so I have my own personalized question feed and ask my own questions.
+
  - As a user I want to be able to update my information because my interests may change after I create my profile.
     - Once logged in as an authorized user, I should have a link to be able to update my information. 
 
 ## Demo User
  - As an unregistered and unauthorized user, I would like an easy to find and clear button to allow me to visit the site as a guest without signing up or logging in.
+
     - I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 # Questions
