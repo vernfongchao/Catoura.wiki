@@ -1,35 +1,24 @@
 # Signing up
 
  - As a non authorized user I should be able to create an account.
-      - I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/topics
+    - I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/topics.
 
  - As a non authorized user who doesn't have an account I should have a link to the sign up form.
-
- - When signing up I should be prompted to enter a first name, last name, username, email address, password, confirm password and a button to submit and redirect to the home feed page. 
-
- - If I unsuccessfully try to sign up. It should refresh the page with the info already semi filled and then have an array of errors listed.
-
- - I want to feel like my account is safe so if i shouldn't be able to create my account with false information nor having my account being able to be logged into with false information.
-
-
- - When signing up i should be prompted to choose a few topics
+    - I want to have easy access to the page that allows me to signup for the website.
+       - When signing up I should be prompted to enter a first name, last name, username, email address, password, confirm password and a button to submit and redirect to a home page. 
+       - If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in.
+    - I want to feel like my account is safe. My account should not be able to be logged into with false information.
 
 # Login
 
- - As an unauthorized user, I want to be able to login to the website 
- - As a user i want to login so i have my own personalized question feed and ask questions
-
- - Once Logged in, I should have a link to be able to update my information. 
- - As a user I wanted to update my information because not everything would be updated from since i created my user
-
- - As a user, I should have an option to delete my account in my edit page. 
- - As a user I want to be able to delete my account if I feel like I no longer want to use this app.
+ - As an unauthorized user, I want to be able to login to the website to become and authorized user.
+    - As a user I want to login so I have my own personalized question feed and ask my own questions.
+ - As a user I want to be able to update my information because my interests may change after I create my profile.
+    - Once logged in as an authorized user, I should have a link to be able to update my information. 
 
 ## Demo User
- - As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-   - When I'm on either the /signup or /login pages:
-       - I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
-
+ - As an unregistered and unauthorized user, I would like an easy to find and clear button to allow me to visit the site as a guest without signing up or logging in.
+    - I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 # Questions
 
@@ -97,23 +86,3 @@ Delete Questions
         - When I am on the search page
           - I can view 10 of my most recent searches
           - So that I can, as a private minded cat, delete my search history
-
-
-
-
-
-
-# Upvotes
-
- - As a user I want to be able to upvote or downvote question and/or answers 
-   - Bonus: also to comments
- - As a user I want to upvote or downvote based on the quality or the importance of the question. 
- - If I upvote a question it is because I feel like that question is the same question I have or because I feel like this question is important and should be answered.
-
- - As a non user and I see a question or answer I want to vote, I will be prompted to signup/login
- - This is a feature to users so if you want to vote you have to be a user
-
- - As a user or non user I should be able to see upvotes and downvotes to a question or answer.
-
- - As a user I want to be able to change or remove my vote
-	 - If I misclicked or want to change how I feel about this question or answer I should be able to change it.
