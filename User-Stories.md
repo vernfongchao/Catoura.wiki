@@ -43,8 +43,11 @@ Delete Questions
 
 # Answers
  - As a logged-in user I want to be able to reply to questions other users have posted, add details to my answer if I also have the same question, or support other answers a question might already have.
+
  - As a logged-in user, I want to be able to see a list of my answers so I can navigate to questions that I have replied to.
+
  - As a logged-in user I want to be able to edit or delete answers I have posted.
+
  - As a logged-in user I will be able to upvote any answer I like or find useful or important,  also I will be able to downvote an answer I dislike or find untrue or inappropriate.
 
 # Topics
