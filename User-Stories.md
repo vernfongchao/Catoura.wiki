@@ -42,25 +42,27 @@ Delete Questions
 
 
 # Answers
- - As a logged-in user I want to be able to reply to questions other users have posted, add details to my answer if I also have the same question, or support other answers a question might already have.
+ - Create Answers
+    - As a logged-in user, I want to be able to reply to questions other users have posted, add details to my answer if I also have the same question, or support other answers a question might already have.
+ - Read Answers
+    - As a logged-in user, I want to be able to see a list of my answers so I can navigate to questions that I have replied to.
 
- - As a logged-in user, I want to be able to see a list of my answers so I can navigate to questions that I have replied to.
-
- - As a logged-in user I want to be able to edit or delete answers I have posted.
-
- - As a logged-in user I will be able to upvote any answer I like or find useful or important,  also I will be able to downvote an answer I dislike or find untrue or inappropriate.
+ - Update Answers
+    - As a logged-in user, I want to be able to edit or delete answers I have posted.
+ - Delete Answers
+    - As a logged-in user, I will be able to delete any answers that I have posted so that I can remove answers to questions that I don't need answered anymore.
 
 # Topics
- - As a logged in User, I want to be able to view and click on a Topic to view questions related to the Topic. 
+ - Create Topic
+    - As a logged in user, I want to be able to view and click on a topic to view questions related to the Topic. 
+    - As a logged in user, I should be able to add my own topic to a question.
 
- - As a logged in User, I should be able to add my own topic to a question.
+ - Read Topic
+    - As a logged in user, I want to be able to view a page that will display a list of topics. I will be able to add a topic to the pre-selected group of topics.
+    - A pre-selected group of topics for the logged-in or logged-out user, will be listed on the left.
 
- - As a logged in User, my homepage will display a list of Topics that were pre-selected on the left of the page. I will be able to add a topic to the pre-selected group of topics on the left.
+ - Update Topic
+    - As a logged in user, I want to be able to update a topic that I have attached to a question. I will be able to change a topic in case I change my mind about the type of topic I have assigned to a question.
 
- - Viewing a question
-    - A pre-selected group of topics (for the Logged-in or Logged-out User) will be listed on the left, and a list of Related Topics will be listed on the right.
-
- - When posting a question:
-	- The website will prompt me to attach a Topic to the question. This way the topics will be assigned to the questions. 
-
-- When navigating to a page with a topic that does not exist, it will display a Page Not Found.
+ - Delete Topic
+    - As a logged in user, I want to be able to delete a topic that I have attached to a question. I will be able to remove a topic in case I change my mind about the type of topic I have assigned to a question.
