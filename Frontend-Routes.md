@@ -7,11 +7,6 @@ Landing Page
 This page displays a landing page to sign up or login
 If a user is logged in it will display the home page if not they will be prompted to login
 
-* **_GET /questions_**
-* **_GET /questions/:id_**
-* **_GET /questions/new_**
-* **_GET /topics/:id_**
-
 ## [/login](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#login)
 Login page
 This page displays a login form
@@ -30,6 +25,10 @@ This page displays a sign-up form
 Question Collection page
 this page displays all the questions a user have made.
 
+* **_GET /questions_**
+* **_GET /questions/:id_**
+* **_GET /questions/new_**
+* **_GET /topics/:id_**
 * **_GET /questions/myquestions_**
 * **_GET /questions/:id/edit_**
 
