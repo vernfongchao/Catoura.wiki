@@ -5,8 +5,12 @@ Frontend Routes:
 ## [/](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#)
 Landing Page
 This page displays a landing page to sign up or login
+If a user is logged in it will display the home page if not they will be prompted to login
 
-* **_GET /_**
+* **_GET /questions_**
+* **_GET /questions/:id_**
+* **_GET /questions/new_**
+* **_GET /topics/:id_**
 
 ## [/login](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#login)
 Login page
@@ -24,21 +28,10 @@ This page displays a sign-up form
 
 ## [/questions]
 Question Collection page
-This page displays a list of all questions and topics made
-
-* **_GET /questions_**
-* **_GET /questions/:id_**
-* **_GET /questions/new_**
-* **_GET /topics/:id_**
-
-
-## [/questions/myquestions](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#question)
-Question Page
-This page displays a list of questions made by current logged in user
+this page displays all the questions a user have made.
 
 * **_GET /questions/myquestions_**
 * **_GET /questions/:id/edit_**
-
 
 ## [/questions/new](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#questionsquestion-form)
 Question Form Page
