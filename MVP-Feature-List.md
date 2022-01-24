@@ -29,11 +29,7 @@ Catoura, a Quora clone, is a website for cats to post questions, answer question
 
 
 ### 5. Topics
- - Logged in users can add a predefined topic to their own questions
- - Logged in users can remove their own topics to their own questions
- - All users can click on a topic to view a list of questions that has that topic
- - Logged in users can assign and/or create a topic to a question	
-
-
-### 6. Bonus Feature
- - Logged in users can upvote questions
+ - Logged in users can add a topic to their own questions
+ - Logged in users can remove their own topics from their own questions
+ - All users can click on a topic to view a list of questions that have been assigned to that topic
+ - Logged in users can assign and/or create a topic to a question
