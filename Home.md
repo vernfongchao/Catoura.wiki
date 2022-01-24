@@ -6,7 +6,7 @@ Catoura, a [Quora](https://www.quora.com/) clone, is a forum application that al
 
 ## [Feature List](https://github.com/vernfongchao/Catoura/wiki/MVP-Feature-List)
 
-List of features needed for the, MVP (Minimum Viable Product) 
+List of features needed for the, Minimum Viable Products
 
 ## [User Stories](https://github.com/vernfongchao/Catoura/wiki/User-Stories)
 
