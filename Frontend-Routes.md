@@ -45,19 +45,16 @@ This is a question's detail page.
 * **_GET /questions/:id_**
 * **_PUT /questions/:id_**
 * **_DELETE /questions/:id_**
-* **_POST /comments_**
-* **_PUT /comments/:id_**
-* **_DELETE /comments/:id_**
 
 API routes:
-* **_POST /questionvotes_**
-* **_DELETE /questionvotes/:id_**
-* **_POST /answervotes_**
-* **_DELETE /answervotes/:id_**
+
+* **_POST /comments_**
+* **_DELETE /comments/:id_**
+
 
 ## [/topics](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#topics)
 This page displays a list of topics
-API routes:
+
 * **_GET /topics_**
 * **_GET /topics/:id_**
 * **_DELETE /topics/:id_**
