@@ -1,6 +1,8 @@
 ### Data Model
 ![Database Tables](https://serving.photos.photobox.com/13010161751cf738877b82e36aece8dfa50b989d3daa836f46b1090eafd5da2ac08ed212.jpg)
 
+
+
 ## Cats 
 | column name | data type | details |
 | ----------- | ----------- | -----------|
